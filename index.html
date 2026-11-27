@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solvex — Build. Solve. Grow.</title>
+<meta name="description" content="Solvex: مواقع، تطبيقات موبايل، وأنظمة إدارة للبيزنس في مصر.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#06122B;--navy2:#0A1F4D;--blue:#3B82FF;--blue2:#2F6BFF;--text:#E8EEFB;--muted:#9FB0D3;--card:rgba(255,255,255,.05);--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',system-ui,sans-serif;background:var(--navy);color:var(--text);line-height:1.7;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(6,18,43,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;letter-spacing:.5px}
+.logo svg{width:30px;height:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;font-weight:700;padding:12px 24px;border-radius:12px;border:0;cursor:pointer;font-family:inherit;font-size:16px;box-shadow:0 8px 30px rgba(59,130,255,.35);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none}
+.btn.sm{padding:8px 18px;font-size:14px}
+.hero{position:relative;padding:90px 0 80px;background:radial-gradient(900px 500px at 80% -10%,rgba(59,130,255,.28),transparent),linear-gradient(180deg,var(--navy2),var(--navy))}
+.tag{display:inline-block;color:var(--blue);border:1px solid rgba(59,130,255,.4);padding:4px 14px;border-radius:99px;font-size:14px;font-weight:600;margin-bottom:22px}
+h1{font-size:clamp(34px,6vw,60px);font-weight:900;line-height:1.25;margin-bottom:18px}
+h1 span{color:var(--blue)}
+.hero p{color:var(--muted);font-size:clamp(17px,2.2vw,21px);max-width:620px;margin-bottom:32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:72px 0}
+h2{font-size:clamp(26px,4vw,38px);font-weight:900;margin-bottom:10px}
+.sub{color:var(--muted);margin-bottom:36px;max-width:560px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:rgba(59,130,255,.6);transform:translateY(-4px)}
+.ic{width:48px;height:48px;border-radius:14px;background:rgba(59,130,255,.15);display:grid;place-items:center;font-size:24px;margin-bottom:14px}
+.card h3{font-size:20px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px}
+.steps{counter-reset:s}
+.step{position:relative;padding-top:8px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font-weight:900;margin-bottom:12px}
+.alt{background:rgba(255,255,255,.025);border-block:1px solid var(--line)}
+.final{text-align:center;padding:90px 0}
+.final p{color:var(--muted);margin:0 auto 28px;max-width:520px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:560px){.hero{padding:60px 0 56px}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#top" aria-label="Solvex">
+    <svg viewBox="0 0 40 40" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l24 24" stroke="#fff" stroke-width="5"/><path d="M8 32L30 10" stroke="#3B82FF" stroke-width="5"/><path d="M22 10h8v8" stroke="#3B82FF" stroke-width="5"/></svg>
+    SOLVEX
+  </a>
+  <a class="btn sm" href="https://m.me/61593294992624" target="_blank" rel="noopener">ابعتلنا رسالة</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <span class="tag">Build. Solve. Grow.</span>
+  <h1>حلول رقمية تخلّي <span>بيزنسك</span> يشتغل أسهل ويكبر أسرع</h1>
+  <p>بنبني مواقع، تطبيقات موبايل، وأنظمة إدارة مخصصة لشغلك: من الفكرة لحد التسليم والدعم.</p>
+  <div class="cta">
+    <a class="btn" href="https://m.me/61593294992624" target="_blank" rel="noopener">💬 ابدأ بمحادثة على Messenger</a>
+    <a class="btn ghost" href="#services">شوف خدماتنا</a>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <h2>إيه اللي نقدر نعمله لبيزنسك؟</h2>
+  <p class="sub">كل مشروع بيتصمم على قد شغلك، مش قالب جاهز.</p>
+  <div class="grid">
+    <div class="card"><div class="ic">🌐</div><h3>مواقع وLanding Pages</h3><p>مواقع تعريفية ومتاجر إلكترونية سريعة وبتشتغل كويس على الموبايل.</p></div>
+    <div class="card"><div class="ic">📱</div><h3>تطبيقات موبايل</h3><p>تطبيقات Android وiOS لعملائك أو لفريقك.</p></div>
+    <div class="card"><div class="ic">⚙️</div><h3>أنظمة إدارة</h3><p>مبيعات، مشتريات، مخزون، وفروع، مع لوحات تحكم وتقارير واضحة.</p></div>
+    <div class="card"><div class="ic">🚀</div><h3>تحسين ودعم</h3><p>تطوير مواقع موجودة، صيانة، وتحسين مستمر بعد التسليم.</p></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>شغلنا بيمشي إزاي</h2>
+  <p class="sub">خطوات بسيطة وواضحة من أول رسالة لحد التشغيل.</p>
+  <div class="grid steps">
+    <div class="step"><h3>نفهم شغلك</h3><p style="color:var(--muted)">بنسمع منك المشكلة والهدف قبل أي حل.</p></div>
+    <div class="step"><h3>نخطط ونصمم</h3><p style="color:var(--muted)">تشوف التصور والتكلفة والمدة قبل ما نبدأ.</p></div>
+    <div class="step"><h3>نبني ونسلّم</h3><p style="color:var(--muted)">تنفيذ على مراحل ومراجعة معاك في كل مرحلة.</p></div>
+    <div class="step"><h3>ندعم ونطوّر</h3><p style="color:var(--muted)">متابعة بعد التسليم وتطوير مع نمو شغلك.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>ليه Solvex؟</h2>
+  <p class="sub">بنبني حاجة تحل مشكلتك فعلًا.</p>
+  <div class="grid">
+    <div class="card"><h3>🎯 حلول على المقاس</h3><p>أنظمة مبنية على طريقة شغلك مش العكس.</p></div>
+    <div class="card"><h3>🔒 أمان وثبات</h3><p>بنهتم بالأداء وحماية البيانات من أول يوم.</p></div>
+    <div class="card"><h3>🤝 تواصل مباشر</h3><p>بتكلم المطوّر نفسه، من غير وسطاء.</p></div>
+  </div>
+</div></section>
+
+<section class="alt final"><div class="wrap">
+  <h2>جاهز نبدأ؟</h2>
+  <p>ابعتلنا رسالة على صفحتنا وقولنا شغلك بيعمل إيه، وهنرد عليك ونقترح أنسب حل.</p>
+  <a class="btn" href="https://m.me/61593294992624" target="_blank" rel="noopener">💬 ابعتلنا رسالة على Messenger</a>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+  <span>© Solvex — Build. Solve. Grow.</span>
+  <a href="https://www.facebook.com/profile.php?id=61593294992624" target="_blank" rel="noopener">صفحتنا على فيسبوك</a>
+</div></footer>
+</body>
+</html>
