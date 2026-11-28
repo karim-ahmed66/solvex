@@ -46,6 +46,14 @@ h2{font-size:clamp(26px,4vw,38px);font-weight:900;margin-bottom:10px}
 .final p{color:var(--muted);margin:0 auto 28px;max-width:520px}
 footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
 .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.chip{display:inline-block;font-size:12px;color:var(--blue);border:1px solid rgba(59,130,255,.4);border-radius:99px;padding:1px 10px;margin-bottom:10px}
+.mock{background:rgba(6,18,43,.7);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.bars{display:flex;align-items:flex-end;gap:8px;height:70px;margin-bottom:10px}
+.bars i{flex:1;background:linear-gradient(180deg,var(--blue),var(--blue2));border-radius:5px 5px 0 0;opacity:.85}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
+.tiles i{aspect-ratio:1;background:rgba(59,130,255,.25);border-radius:8px}
+.row{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);padding:4px 0;border-top:1px solid var(--line)}
+.demo p{margin-top:6px}
 @media(max-width:560px){.hero{padding:60px 0 56px}section{padding:52px 0}}
 </style>
 </head>
@@ -91,7 +99,44 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
   </div>
 </div></section>
 
-<section><div class="wrap">
+<section id="demos"><div class="wrap">
+  <h2>نماذج من الحلول</h2>
+  <p class="sub">أمثلة توضيحية لشكل الأنظمة اللي بنبنيها (نماذج للعرض، مش أعمال عملاء).</p>
+  <div class="grid">
+    <div class="card demo">
+      <span class="chip">نموذج توضيحي</span>
+      <h3>🍽️ نظام مطعم / كافيه</h3>
+      <div class="mock">
+        <div class="bars"><i style="height:40%"></i><i style="height:65%"></i><i style="height:50%"></i><i style="height:85%"></i><i style="height:70%"></i><i style="height:95%"></i></div>
+        <div class="row"><span>مبيعات اليوم</span><b>—</b></div>
+        <div class="row"><span>أكتر صنف مبيعًا</span><b>—</b></div>
+      </div>
+      <p><b>المشكلة:</b> تسجيل ورقي وجرد غير دقيق.<br><b>الحل:</b> نقطة بيع، مخزون، وتقارير يومية.</p>
+    </div>
+    <div class="card demo">
+      <span class="chip">نموذج توضيحي</span>
+      <h3>🛍️ متجر إلكتروني</h3>
+      <div class="mock">
+        <div class="tiles"><i></i><i></i><i></i><i></i></div>
+        <div class="row"><span>طلبات جديدة</span><b>—</b></div>
+        <div class="row"><span>حالة الشحن</span><b>—</b></div>
+      </div>
+      <p><b>المشكلة:</b> الطلبات على الواتساب وبتضيع.<br><b>الحل:</b> متجر بمنتجات وطلبات ومتابعة شحن.</p>
+    </div>
+    <div class="card demo">
+      <span class="chip">نموذج توضيحي</span>
+      <h3>🏢 نظام فروع ومخزون</h3>
+      <div class="mock">
+        <div class="bars"><i style="height:55%"></i><i style="height:35%"></i><i style="height:80%"></i><i style="height:60%"></i><i style="height:45%"></i><i style="height:75%"></i></div>
+        <div class="row"><span>مخزون كل فرع</span><b>—</b></div>
+        <div class="row"><span>تحويلات بين الفروع</span><b>—</b></div>
+      </div>
+      <p><b>المشكلة:</b> مفيش رؤية موحدة للفروع.<br><b>الحل:</b> لوحة تحكم بصلاحيات وتقارير مجمعة.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
   <h2>ليه Solvex؟</h2>
   <p class="sub">بنبني حاجة تحل مشكلتك فعلًا.</p>
   <div class="grid">
@@ -101,7 +146,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
   </div>
 </div></section>
 
-<section class="alt final"><div class="wrap">
+<section class="final"><div class="wrap">
   <h2>جاهز نبدأ؟</h2>
   <p>ابعتلنا رسالة على صفحتنا وقولنا شغلك بيعمل إيه، وهنرد عليك ونقترح أنسب حل.</p>
   <a class="btn" href="https://m.me/61593294992624" target="_blank" rel="noopener">💬 ابعتلنا رسالة على Messenger</a>
